@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		5A7CBE192F87300A004F030B /* StudySnap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudySnap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000001111AAAA00000001 /* Secrets.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +46,7 @@
 		5A7CBE102F87300A004F030B = {
 			isa = PBXGroup;
 			children = (
+				AA0000001111AAAA00000001 /* Secrets.xcconfig */,
 				5A7CBE1B2F87300A004F030B /* StudySnap */,
 				5A7CBE1A2F87300A004F030B /* Products */,
 			);
@@ -140,6 +142,7 @@
 /* Begin XCBuildConfiguration section */
 		5A7CBE302F873010004F030B /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0000001111AAAA00000001 /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -172,6 +175,7 @@
 		};
 		5A7CBE312F873010004F030B /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0000001111AAAA00000001 /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
